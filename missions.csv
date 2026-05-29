@@ -1,0 +1,18 @@
+Appointment_ID,Hero_ID,Doctor,Department,Illness,Visit_Duration,Date
+5001,101,Nick Fury,Combat,Vulture Attack,45,2026-01-10
+5002,102,Tony Stark,Engineering,Arc Reactor Failure,70,2026-01-12
+5003,103,,Stealth,Result Pending,25,2026-01-15
+5004,104,Odin,Magic,Frostbite,90,2026-01-18
+5005,105,Carol Danvers,Space,,50,2026-01-20
+5006,106,Bruce Banner,Science,Rage Episode,120,2026-01-22
+5007,107,,Mystic Arts,Dark Magic Exposure,40,2026-01-24
+5008,108,Wong,,Chaos Magic,65,2026-01-25
+5009,109,Shuri,Medical,Energy Blast,30,2026-01-27
+5010,110,Hank Pym,Research,Shrinking Accident,20,2026-01-28
+5011,111,Janet Van Dyne,Research,,35,2026-01-29
+5012,112,Rocket,Engineering,Ship Damage,55,2026-01-30
+5013,113,,Combat,Cosmic Radiation,75,2026-02-01
+5014,114,Rocket,Engineering,,45,2026-02-03
+5015,115,Groot,Botanical,Branch Decay,15,2026-02-04
+5015,115,Groot,Botanical,Branch Decay,15,2026-02-04
+,101,Nick Fury,Combat,Vulture Attack,45,2026-02-05

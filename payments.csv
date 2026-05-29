@@ -1,0 +1,18 @@
+Bill_ID,Appointment_ID,Amount,Tax,Medication,Dosage,Refill,Payment_Status,Payment_Date
+9001,5001,500,50,Web Fluid,2 shots,Yes,Paid,2026-01-11
+9002,5002,1200,120,Nano Repair Kit,1 unit,No,Unpaid,2026-01-13
+9003,5003,300,30,,,,"",2026-01-16
+9004,5004,1500,150,Frost Potion,3 doses,Yes,Paid,2026-01-19
+9005,5005,800,80,Cosmic Serum,,No,,2026-01-21
+9006,5006,2000,200,Gamma Suppressant,5 pills,Yes,Partial,2026-01-23
+9007,5007,950,95,,,No,Unpaid,2026-01-24
+9008,5008,1100,110,Chaos Stabilizer,2 doses,,Paid,2026-01-26
+9009,5009,700,70,Vibranium Wrap,1 pack,No,Paid,2026-01-27
+9010,5010,400,40,Pym Particles,Small dose,No,Unpaid,2026-01-28
+9011,5011,600,60,,,No,Paid,2026-01-29
+9012,5012,1300,130,Engine Grease,2 tubes,Yes,,2026-01-31
+9013,5013,1450,145,Space Antidote,1 vial,No,Unpaid,2026-02-02
+9014,5014,750,75,,,Yes,Paid,2026-02-03
+9015,5015,250,25,Tree Sap,2 drops,No,Paid,2026-02-05
+9015,5015,250,25,Tree Sap,2 drops,No,Paid,2026-02-05
+9016,,900,90,Arc Booster,1 unit,Yes,Paid,2026-02-06
